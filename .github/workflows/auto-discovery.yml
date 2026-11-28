@@ -16,6 +16,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -34,7 +36,7 @@ jobs:
           print(f'Total candidates found: {len(data)}')
           "
 
-      - name: Prepare Discovery Summary and Commit Changes
+      - name: Process Candidates and Commit to Main
         id: process_candidates
         run: |
           python3 -c "
@@ -52,31 +54,11 @@ jobs:
               f.write('\n'.join(lines) + '\n')
           " >> $GITHUB_OUTPUT
 
-      - name: Commit and Push Candidate Branch
+      - name: Commit and Push Directly to Main
         if: steps.process_candidates.outputs.has_candidates == 'true'
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git checkout -B auto-discovery-candidates
           git add README.md
-          git commit -m "chore: add auto-discovered Avalonia projects"
-          git push -f origin auto-discovery-candidates
-
-      - name: Create Pull Request via GitHub CLI
-        if: steps.process_candidates.outputs.has_candidates == 'true'
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          # Try targeting master or main within Alphaws/awesome-avalonia
-          gh pr create \
-            --repo Alphaws/awesome-avalonia \
-            --title "🤖 [Auto-Discovery] New Avalonia Projects & Libraries Found" \
-            --body "Automated scan discovered new Avalonia projects. Please review and categorize them." \
-            --head auto-discovery-candidates \
-            --base master || \
-          gh pr create \
-            --repo Alphaws/awesome-avalonia \
-            --title "🤖 [Auto-Discovery] New Avalonia Projects & Libraries Found" \
-            --body "Automated scan discovered new Avalonia projects. Please review and categorize them." \
-            --head auto-discovery-candidates \
-            --base main || true
+          git commit -m "chore: auto-discover new Avalonia projects" || exit 0
+          git push origin main
