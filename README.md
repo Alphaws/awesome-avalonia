@@ -64,6 +64,7 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 - [432hz Player](https://github.com/mysteryx93/HanumanInstituteApps/wiki/432hz-Player) - Plays music in 432hz.
 - [Amplitude Soundboard](https://github.com/dan0v/AmplitudeSoundboard) - A sleek, cross-platform soundboard, available for Windows, Linux, and macOS.
 - [Apollo Studio](https://github.com/mat1jaczyyy/apollo-studio) - Apollo Studio is a standalone editor and live playback engine for RGB Launchpad light effects.
+- [Bluestone](https://github.com/djflan/Bluestone) - Open-source, cross-platform digital audio workstation (DAW) built with Avalonia.
 - [DrumBuddy](https://github.com/sz-balage/DrumBuddy) - A cross-platform app for drummers, allowing them to record, manage, and learn new digital sheets, with real-time feedback.
 - [OpenPhonos](https://github.com/amp64/openphonos) - A cross-platform Sonos app built with Avalonia.
 - [OpenUTAU](https://github.com/stakira/OpenUtau) - A cross-platform singing synthesis platform.
@@ -142,6 +143,7 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 - [Everywhere](https://github.com/DearVa/Everywhere) - Everywhere is a context-aware, interactive AI/LLM assistant built with .NET and Avalonia.
 - [iTimeSlot](https://github.com/hoyho/iTimeSlot) - A cross-platform and freestyle time management app for you to focus on completing tasks.
 - [OmniQuill](https://github.com/xianshi3/omni-quill) - Cross-platform Markdown-to-PDF desktop editor with real-time preview and export.
+- [Peek](https://github.com/Peek-Access/Peek) - Accessibility-first screen reader for Windows built on Avalonia with AI and OCR.
 - [Sapphire Notes](https://github.com/davidtimovski/sapphire-notes) - A cross-platform desktop application for managing notes.
 - [SnapX](https://github.com/SnapXL/SnapX) - A cross-platform productivity tool that can upload images, video, text, and files in general.
 - [Team Sketch](https://github.com/davidtimovski/team-sketch) - A cross-platform desktop application for collaborative drawing.
@@ -176,10 +178,13 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 - [RestApia Client](https://www.restapia.app/pages/features/code-driven) - Flex your coding skills while building API requests, and enjoy full flexibility without form-based hassles
 - [RoslynPad](https://github.com/aelij/RoslynPad) - A cross-platform C# editor based on Roslyn and AvalonEdit.
 - [SourceGit](https://github.com/sourcegit-scm/sourcegit) - A cross-platform Git desktop client.
+- [SpaceSharp](https://github.com/SpaceSharpApp/SpaceSharp) - Fast Windows disk space analyzer and treemap visualizer built with Avalonia.
 - [SqlServerAgMonitor](https://github.com/HannahVernon/SqlServerAgMonitor) - Cross-platform desktop app for real-time monitoring and management of SQL Server Availability Groups.
+- [Sweepling](https://github.com/hazeliscoding/sweepling) - Lightweight tray application to safely clean up leftover Claude Code sessions.
 - [Syndiesis](https://github.com/Rekkonnect/Syndiesis) - A syntax (and more) visualizer for C# code powered by Roslyn.
 - [ULogViewer](https://github.com/carina-studio/ULogViewer) - Cross-platform universal log viewer which supports customizable logs reading/parsing/displaying.
 - [UVtools](https://github.com/sn4k3/UVtools) - A cross-platform MSLA/DLP, file analysis, calibration, repair, conversion, manipulation, image processing, stacked layers, openCV.
+- [VioLens](https://github.com/MarkSPowell/VioLens) - Free, open source HTTPS debugging proxy and alternative to Fiddler.
 - [WoWDatabaseEditor](https://github.com/BAndysc/WoWDatabaseEditor) - Cross-platform IDE and smart script editor for World of Warcraft emulator databases.
 
 ### Other
@@ -234,6 +239,7 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 - [Peachpie.Avalonia](https://github.com/FibonacciFox/Peachpie.Avalonia) - Library that allows you to create cross-platform applications in PHP in the .NET environment using Avalonia UI.
 - [ShowMeTheXaml.Avalonia](https://github.com/AvaloniaUtils/ShowMeTheXaml.Avalonia) - A control that makes it easier to display the corresponding XAML at runtime.
 - [Sortable.Avalonia](https://github.com/russkyc/sortable-avalonia) - Animated drag-drop and sort-swap behavior attachments for Avalonia inspired by SortableJS
+- [Sparkle.Live2DView](https://github.com/Mozi216/Sparkle.Live2DView) - Lightweight Live2D Cubism rendering and motion playback control for Avalonia.
 - [Verify.Avalonia](https://github.com/VerifyTests/Verify.Avalonia) - Extends Verify to allow verification of Avalonia UIs using headless testing.
 
 ### Localization / Translation / i18n
@@ -342,6 +348,7 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 - [AvaloniaSpacedGrid](https://github.com/Nickelony/SpacedGrid-Avalonia) - An extension of AvaloniaUI's Grid class with added RowSpacing and ColumnSpacing properties.
 - [Avalonia.PropertyGrid](https://github.com/bodong1987/Avalonia.PropertyGrid) - A property editing control similar to DevExpress.PropertyGridControl.
 - [CalendarControl](https://github.com/satial-interfaces/CalendarControl) - A calendar control (week view) for Avalonia.
+- [Consolonia](https://github.com/jinek/Consolonia) - Cross-platform framework for building terminal user interfaces using Avalonia XAML.
 - [DialogHost.Avalonia](https://github.com/AvaloniaUtils/DialogHost.Avalonia) - Managed asynchronous overlay dialogs implementation.
 - [DotNetCampus.InkCanvas](https://github.com/dotnet-campus/DotNetCampus.InkCanvas) - An InkCanvas control for drawing and handwriting on Avalonia.
 - [Egorozh.ColorPicker](https://github.com/egorozh/Egorozh.ColorPicker) - A color picker with RGB and HSB support.
