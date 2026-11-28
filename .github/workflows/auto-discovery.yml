@@ -1,0 +1,67 @@
+name: Auto Discover Avalonia Projects
+
+on:
+  schedule:
+    # Runs every Monday at 08:00 UTC
+    - cron: '0 8 * * 1'
+  workflow_dispatch: # Allows manual trigger from GitHub Actions tab
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run Auto-Discovery Script
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 tools/discover.py --min-stars 30 --json > discovered.json
+          python3 -c "
+          import json
+          with open('discovered.json') as f:
+              data = json.load(f)
+          print(f'Total candidates found: {len(data)}')
+          "
+
+      - name: Prepare Discovery Summary
+        id: summary
+        run: |
+          python3 -c "
+          import json
+          with open('discovered.json') as f:
+              data = json.load(f)
+          if not data:
+              print('has_candidates=false')
+              exit(0)
+          print('has_candidates=true')
+          lines = ['### Newly Discovered Avalonia Projects\n']
+          for p in data:
+              lines.append(f\"- [{p['name']}]({p['url']}) - {p['description']} (⭐ {p['stars']})\")
+          with open('summary.md', 'w') as out:
+              out.write('\n'.join(lines))
+          " >> $GITHUB_OUTPUT
+
+      - name: Create Pull Request with New Candidates
+        if: steps.summary.outputs.has_candidates == 'true'
+        uses: peter-evans/create-pull-request@v6
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          commit-message: "chore: add auto-discovered Avalonia projects"
+          branch: auto-discovery-candidates
+          delete-branch: true
+          title: "🤖 [Auto-Discovery] New Avalonia Projects & Libraries Found"
+          body-path: summary.md
+          labels: |
+            automated-pr
+            discovery
