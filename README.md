@@ -75,9 +75,11 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 ### Communication
 
 - [Egram](https://github.com/egramtel/egram.tel) - Egram is an unofficial cross-platform Telegram client written in C#, .NET Core, ReactiveUI, and Avalonia.
+- [GheychiApp](https://github.com/MahdiyarGHD/GheychiApp) - Privacy-focused Android SMS messaging app with on-device AI spam detection built with Avalonia.
 - [GroupMe Desktop Client](https://github.com/alexdillon/GroupMeClientAvalonia) - GroupMe Desktop Client Avalonia is an open-source, cross-platform, modular client for GroupMe messaging.
 - [Laney](https://github.com/Elorucov/Laney-Avalonia) - An unofficial cross-platform client for VK Messenger written in C#, .NET and Avalonia.
 - [Loon](https://github.com/mike-ward/Loon) - Loon is a cross-platform desktop twitter client. It's minimal design mimics gadget style applications.
+- [Scramble](https://github.com/DavidGershony/Scramble) - End-to-end encrypted group messaging app over Nostr built with .NET and Avalonia.
 - [SkillChat](https://github.com/SkillChat/SkillChat) - A cross-platform open-source messenger with real-time chat, sending files, receiving notifications, and the ability to deploy on a private server.
 
 ### Documents
@@ -89,7 +91,9 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 ### Data Transfer
 
 - [Camelotia](https://github.com/reactiveui/Camelotia) - Cross-platform demo file manager for cloud storage.
+- [Cross Platform Download Manager](https://github.com/adel-bakhshi/CrossPlatformDownloadManager) - Fast, multi-threaded cross-platform download manager with browser integration.
 - [Jaya](https://github.com/waliarubal/Jaya) - Cross-platform file explorer application for Windows, Linux, and macOS operating systems.
+- [Peerfluence](https://github.com/ligenq/Peerfluence) - Cross-platform BitTorrent client with Torznab integration and MCP support.
 - [Purple Explorer](https://github.com/telstrapurple/PurpleExplorer) - A cross-platform desktop application to manage messages in Azure service bus and queue.
 
 ### Finance
@@ -105,17 +109,21 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 - [IronVault](https://github.com/NeverMorewd/IronVault) - Retro tank-battle game built with Avalonia UI & Pipboy.Avalonia — 100 hand-crafted stages, pure vector graphics, playable in the browser via WebAssembly.
 - [MzingaViewer](https://github.com/jonthysell/Mzinga) - Cross-platform UI for playing the board game Hive against compatible AIs.
 - [Polymerium](https://github.com/d3ara1n/Polymerium) - A Minecraft launcher that thinks differently about game management.
+- [ps3-disc-dumper](https://github.com/13xforever/ps3-disc-dumper) - Cross-platform utility to create clean, decrypted backups of PlayStation 3 discs with RPCS3 compatibility.
 - [RoadCaptain](https://github.com/sandermvanvliet/RoadCaptain) - Build and run custom routes in Zwift the virtual cycling world.
 - [Ryujinx](https://git.ryujinx.app/ryubing/ryujinx) - Nintendo Switch emulator with excellent accuracy and performance.
 - [Spune](https://github.com/NHLStenden/Spune) - A story-based gaming engine built with Avalonia.
 - [Steam Superheater](https://github.com/fgsfds/Steam-Superheater) - Fixes downloader for Steam games.
 - [VRCFaceTracking.Avalonia](https://github.com/dfgHiatus/VRCFaceTracking.Avalonia) - A cross-platform Avalonia re-make of [VRCFaceTracking](https://github.com/benaclejames/VRCFaceTracking).
+- [Watt Toolkit](https://github.com/BeyondDimension/SteamTools) - Open-source, cross-platform multi-functional toolkit and utility box for Steam users.
 
 ### Graphics
 
+- [Artemis](https://github.com/Artemis-RGB/Artemis) - Open-source, advanced unified cross-platform RGB lighting platform and surface editor.
 - [Beutl](https://github.com/b-editor/beutl) - Cross-platform video editing (compositing) software.
 - [Core2D](https://github.com/wieslawsoltes/Core2D) - A multi-platform data driven 2D diagram editor.
 - [CsGrafeq](https://github.com/jyswjjgdwtdtj/CsGrafeq) - A cross-platform geometry sketchpad and implicit function plotting tool.
+- [ImageGlass](https://github.com/d2phap/ImageGlass) - Fast, lightweight, and versatile open-source image viewer supporting over 90 formats.
 - [Lacmus](https://github.com/lacmus-foundation/lacmus-app) - The program for searching through photos from the air of lost people in the forest using Retina Net neural network.
 - [PicView](https://github.com/Ruben2776/PicView) - Fast, free and customizable image viewer for Windows 10 and 11. 
 - [PixelViewer](https://github.com/carina-studio/PixelViewer) - Cross-platform image viewer which supports reading raw Luminance/YUV/RGB/ARGB pixels data from file and rendering it.
@@ -137,6 +145,7 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 
 - [Asv.Drones](https://github.com/asv-soft/asv-drones) - Open source user-friendly software solution designed to provide remote control and monitoring of drones, payloads, and RTK base stations.
 - [AvaloniaILSpy](https://github.com/icsharpcode/AvaloniaILSpy) - Avalonia-based .NET Decompiler (port of ILSpy).
+- [AvaloniaVisualBasic6](https://github.com/BAndysc/AvaloniaVisualBasic6) - Recreation of the classic Visual Basic 6 IDE and language built in C# with Avalonia.
 - [AvalonStudio](https://github.com/VitalElement/AvalonStudio) - Cross-platform IDE and Shell.
 - [BlitzSearch](http://github.com/natestah/blitzSearch) - Windows, Find-in-Files Tool, an improved Find-in-files Experience for any IDE.
 - [DAGE](https://github.com/KvanTTT/DAGE) - DAGE is an Desktop Antlr grammar editor.
@@ -145,18 +154,23 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 - [Git-It-GUI](https://github.com/reignstudios/Git-It-GUI) - A Git GUI client designed to be simple with game studio collaboration in mind.
 - [JSON Formatter](https://github.com/davidtimovski/json-formatter) - A cross-platform desktop application for formatting JSON strings.
 - [Kangaroo IP Scanner](https://github.com/ewilliams0305/kangaroo) - Cross-platform IP scanner application.
+- [LiteDBStudio](https://github.com/AscendLiu/LiteDBStudio) - Lightweight cross-platform GUI management and query tool for LiteDB databases.
 - [MatoEditor](https://github.com/CoolCoolTomato/MatoEditor) - A beautiful markdown editor.
 - [Modern VICE PDB Monitor](https://github.com/MihaMarkic/modern-vice-pdb-monitor) - Provides a cross-platform debugging environment for VICE emulator. Uses AvaloniaEdit as well.
+- [MSBuildStructuredLog](https://github.com/KirillOsenkov/MSBuildStructuredLog) - Structured log viewer and analyzer for MSBuild binary logs with a cross-platform Avalonia UI.
 - [Parquet Floor](https://github.com/aloneguid/parquet-dotnet) - Floor is a reference implementation of the desktop application to view Apache Parquet files.
+- [pgNimbus](https://github.com/Shman4ik/pgNimbus) - Fast, open-source PostgreSQL desktop management client.
 - [Pororoca](https://github.com/alexandrehtrb/Pororoca) - A HTTP testing tool with support for HTTP/2 and HTTP/3. Alternative to Postman.
 - [PowerShell GraphicalTools](https://github.com/PowerShell/GraphicalTools) - A module that mixes PowerShell and GUIs!
 - [Radish](https://github.com/x2bool/radish) - Cross-platform desktop client designed exclusively for Redis.
 - [RestApia Client](https://www.restapia.app/pages/features/code-driven) - Flex your coding skills while building API requests, and enjoy full flexibility without form-based hassles
 - [RoslynPad](https://github.com/aelij/RoslynPad) - A cross-platform C# editor based on Roslyn and AvalonEdit.
 - [SourceGit](https://github.com/sourcegit-scm/sourcegit) - A cross-platform Git desktop client.
+- [SqlServerAgMonitor](https://github.com/HannahVernon/SqlServerAgMonitor) - Cross-platform desktop app for real-time monitoring and management of SQL Server Availability Groups.
 - [Syndiesis](https://github.com/Rekkonnect/Syndiesis) - A syntax (and more) visualizer for C# code powered by Roslyn.
 - [ULogViewer](https://github.com/carina-studio/ULogViewer) - Cross-platform universal log viewer which supports customizable logs reading/parsing/displaying.
 - [UVtools](https://github.com/sn4k3/UVtools) - A cross-platform MSLA/DLP, file analysis, calibration, repair, conversion, manipulation, image processing, stacked layers, openCV.
+- [WoWDatabaseEditor](https://github.com/BAndysc/WoWDatabaseEditor) - Cross-platform IDE and smart script editor for World of Warcraft emulator databases.
 
 ### Other
 
@@ -290,8 +304,10 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 - [Avalonia Accelerate](https://avaloniaui.net/accelerate#mediaplayer) - A premium Media Player control, developed by the team behind Avalonia.
 - [AvaloniaGif](https://github.com/AvaloniaUI/Avalonia.GIF) - Purely C# GIF decoder and animation library.
 - [FFME.Avalonia](https://github.com/WangsYi/ffme.avalonia) - MediaElement based on FFMpeg.
+- [FFmpegVideoPlayer.Avalonia](https://github.com/jojomondag/FFmpegVideoPlayer.Avalonia) - Standalone cross-platform FFmpeg video player control for Avalonia.
 - [LibVLCSharp.Avalonia](https://code.videolan.org/videolan/LibVLCSharp) - A cross-platform LibVLC Media Player SDK for .NET with Avalonia integration.
 - [MarcusW.VncClient](https://github.com/MarcusWichelmann/MarcusW.VncClient) - A high-performance, cross-platform VNC client control with Avalonia support.
+- [MediaPlayer](https://github.com/wieslawsoltes/MediaPlayer) - Cross-platform media player control with GPU-accelerated rendering and playback backends.
 - [MediaPlayerUI](https://github.com/mysteryx93/MediaPlayerUI.NET/) - Re-usable media player UI.
 - [Mpv.Avalonia](https://github.com/saverinonrails/Mpv.Avalonia/) - MediaControl for avalonia based on MPV and OpenGL.
 
@@ -344,6 +360,7 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 - [Tulesha.ToolBarControls.Avalonia](https://github.com/Tulesha/ToolBarControls.Avalonia) - A ToolBar and ToolBarTray controls for Avalonia.
 - [Ursa.Avalonia](https://github.com/irihitech/Ursa.Avalonia) - Ursa is a UI library for building cross-platform UIs with Avalonia UI.
 - [UVtools.AvaloniaControls](https://github.com/sn4k3/UVtools/tree/master/UVtools.AvaloniaControls) - Fast and configurable AdvancedImageBox with image modes, pan & zoom, select regions, pixel grid, and cursor images.
+- [WPFDevelopers.Avalonia](https://github.com/WPFDevelopersOrg/WPFDevelopers.Avalonia) - A collection of custom UI controls and components for Avalonia.
 - [Xamarin.Forms.Platform.Avalonia](https://github.com/zhongzf/Xamarin.Forms.Platform.Avalonia) - Xamarin Forms platform implemented with Avalonia (A multi-platform .NET UI framework).
 
 ### Games and Game engines
