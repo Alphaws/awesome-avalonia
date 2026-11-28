@@ -34,8 +34,8 @@ jobs:
           print(f'Total candidates found: {len(data)}')
           "
 
-      - name: Prepare Discovery Summary
-        id: summary
+      - name: Prepare Discovery Summary and Commit Changes
+        id: process_candidates
         run: |
           python3 -c "
           import json
@@ -45,23 +45,30 @@ jobs:
               print('has_candidates=false')
               exit(0)
           print('has_candidates=true')
-          lines = ['### Newly Discovered Avalonia Projects\n']
+          lines = ['\n\n### Discovered Candidates (Auto-Review)\n\n']
           for p in data:
               lines.append(f\"- [{p['name']}]({p['url']}) - {p['description']} (⭐ {p['stars']})\")
-          with open('summary.md', 'w') as out:
-              out.write('\n'.join(lines))
+          with open('README.md', 'a', encoding='utf-8') as f:
+              f.write('\n'.join(lines) + '\n')
           " >> $GITHUB_OUTPUT
 
-      - name: Create Pull Request with New Candidates
-        if: steps.summary.outputs.has_candidates == 'true'
-        uses: peter-evans/create-pull-request@v6
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          commit-message: "chore: add auto-discovered Avalonia projects"
-          branch: auto-discovery-candidates
-          delete-branch: true
-          title: "🤖 [Auto-Discovery] New Avalonia Projects & Libraries Found"
-          body-path: summary.md
-          labels: |
-            automated-pr
-            discovery
+      - name: Commit and Push Candidate Branch
+        if: steps.process_candidates.outputs.has_candidates == 'true'
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout -B auto-discovery-candidates
+          git add README.md
+          git commit -m "chore: add auto-discovered Avalonia projects"
+          git push -f origin auto-discovery-candidates
+
+      - name: Create Pull Request via GitHub CLI
+        if: steps.process_candidates.outputs.has_candidates == 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh pr create \
+            --title "🤖 [Auto-Discovery] New Avalonia Projects & Libraries Found" \
+            --body "Automated scan discovered new Avalonia projects. Please review and categorize them." \
+            --head auto-discovery-candidates \
+            --base main || true
