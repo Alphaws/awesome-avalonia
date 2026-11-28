@@ -92,6 +92,7 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 
 - [Camelotia](https://github.com/reactiveui/Camelotia) - Cross-platform demo file manager for cloud storage.
 - [Cross Platform Download Manager](https://github.com/adel-bakhshi/CrossPlatformDownloadManager) - Fast, multi-threaded cross-platform download manager with browser integration.
+- [FileSurfer](https://github.com/JANECEA/FileSurfer) - Modern cross-platform file explorer for technical users with built-in SFTP and Git integration.
 - [Jaya](https://github.com/waliarubal/Jaya) - Cross-platform file explorer application for Windows, Linux, and macOS operating systems.
 - [Peerfluence](https://github.com/ligenq/Peerfluence) - Cross-platform BitTorrent client with Torznab integration and MCP support.
 - [Purple Explorer](https://github.com/telstrapurple/PurpleExplorer) - A cross-platform desktop application to manage messages in Azure service bus and queue.
@@ -110,6 +111,7 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 - [MzingaViewer](https://github.com/jonthysell/Mzinga) - Cross-platform UI for playing the board game Hive against compatible AIs.
 - [Polymerium](https://github.com/d3ara1n/Polymerium) - A Minecraft launcher that thinks differently about game management.
 - [ps3-disc-dumper](https://github.com/13xforever/ps3-disc-dumper) - Cross-platform utility to create clean, decrypted backups of PlayStation 3 discs with RPCS3 compatibility.
+- [ReOsuStoryboardPlayer](https://github.com/MikiraSora/ReOsuStoryboardPlayer.Avalonia) - Cross-platform osu! storyboard player supporting Windows, Android, and WebAssembly.
 - [RoadCaptain](https://github.com/sandermvanvliet/RoadCaptain) - Build and run custom routes in Zwift the virtual cycling world.
 - [Ryujinx](https://git.ryujinx.app/ryubing/ryujinx) - Nintendo Switch emulator with excellent accuracy and performance.
 - [Spune](https://github.com/NHLStenden/Spune) - A story-based gaming engine built with Avalonia.
@@ -126,16 +128,20 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 - [ImageGlass](https://github.com/d2phap/ImageGlass) - Fast, lightweight, and versatile open-source image viewer supporting over 90 formats.
 - [Lacmus](https://github.com/lacmus-foundation/lacmus-app) - The program for searching through photos from the air of lost people in the forest using Retina Net neural network.
 - [PicView](https://github.com/Ruben2776/PicView) - Fast, free and customizable image viewer for Windows 10 and 11. 
+- [PixiEditor](https://github.com/PixiEditor/PixiEditor) - Fast, feature-rich universal 2D pixel art and graphic editor for cross-platform desktop.
 - [PixelViewer](https://github.com/carina-studio/PixelViewer) - Cross-platform image viewer which supports reading raw Luminance/YUV/RGB/ARGB pixels data from file and rendering it.
 - [SpiroNet](https://github.com/wieslawsoltes/SpiroNet) - The .NET C# port of libspiro - conversion between spiro control points and bezier's.
 - [TreeViewer](https://github.com/arklumpus/TreeViewer) - Cross-platform software to draw phylogenetic trees.
 - [Xamlade](https://github.com/ComradeAkei/Xamlade) - Visual Avalonia UI XAML editor.
+- [XerahS](https://github.com/ShareX/XerahS) - Modern cross-platform screen capture and productivity tool reimagined from ShareX.
 
 ### Productivity
 
 - [Betakads](https://github.com/ZadokJoshua/betakads-avalonia-app) - An AI-powered flashcards generator.
+- [ClamAV-GUI](https://github.com/sPROFFEs/ClamAV-GUI) - Modern cross-platform graphical frontend for ClamAV antivirus engine.
 - [Everywhere](https://github.com/DearVa/Everywhere) - Everywhere is a context-aware, interactive AI/LLM assistant built with .NET and Avalonia.
 - [iTimeSlot](https://github.com/hoyho/iTimeSlot) - A cross-platform and freestyle time management app for you to focus on completing tasks.
+- [OmniQuill](https://github.com/xianshi3/omni-quill) - Cross-platform Markdown-to-PDF desktop editor with real-time preview and export.
 - [Sapphire Notes](https://github.com/davidtimovski/sapphire-notes) - A cross-platform desktop application for managing notes.
 - [SnapX](https://github.com/SnapXL/SnapX) - A cross-platform productivity tool that can upload images, video, text, and files in general.
 - [Team Sketch](https://github.com/davidtimovski/team-sketch) - A cross-platform desktop application for collaborative drawing.
@@ -148,10 +154,14 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 - [AvaloniaVisualBasic6](https://github.com/BAndysc/AvaloniaVisualBasic6) - Recreation of the classic Visual Basic 6 IDE and language built in C# with Avalonia.
 - [AvalonStudio](https://github.com/VitalElement/AvalonStudio) - Cross-platform IDE and Shell.
 - [BlitzSearch](http://github.com/natestah/blitzSearch) - Windows, Find-in-Files Tool, an improved Find-in-files Experience for any IDE.
+- [CxShell](https://github.com/AtomUICommunity/CxShell) - Cross-platform SSH/SFTP terminal client and remote workspace with server monitoring.
 - [DAGE](https://github.com/KvanTTT/DAGE) - DAGE is an Desktop Antlr grammar editor.
+- [DevAtlas](https://github.com/kodzamani/DevAtlas) - Modern desktop developer tool to auto-discover and organize coding projects across local drives.
+- [Devolutions Terminal](https://github.com/Devolutions/devolutions-terminal) - High-performance cross-platform terminal emulator powered by Avalonia, Skia, and NativeAOT.
 - [DevTools for Avalonia](https://www.devtools.nlnet.net) - A third-party interface debugging functionality for Avalonia, providing user-friendly and rich debugging features.
 - [FVim](https://github.com/yatli/fvim) - Cross-platform Neovim front-end UI, built with F# + Avalonia.
 - [Git-It-GUI](https://github.com/reignstudios/Git-It-GUI) - A Git GUI client designed to be simple with game studio collaboration in mind.
+- [GliderUI](https://github.com/mdgrs-mei/GliderUI) - Cross-platform desktop GUI framework for PowerShell powered by Avalonia IPC architecture.
 - [JSON Formatter](https://github.com/davidtimovski/json-formatter) - A cross-platform desktop application for formatting JSON strings.
 - [Kangaroo IP Scanner](https://github.com/ewilliams0305/kangaroo) - Cross-platform IP scanner application.
 - [LiteDBStudio](https://github.com/AscendLiu/LiteDBStudio) - Lightweight cross-platform GUI management and query tool for LiteDB databases.
@@ -286,6 +296,7 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 
 - [Dock](https://github.com/wieslawsoltes/Dock) - A docking layout system.
 - [NP.Avalonia.Unidock](https://github.com/npolyak/NP.Avalonia.Unidock) - Simple VS2022-like window and view docking.
+- [PixiDocks](https://github.com/PixiEditor/PixiDocks) - Highly performant, modern docking system designed for complex Avalonia desktop editors.
 - [UniDock](https://github.com/npolyak/NP.Avalonia.UniDock) - A docking layout system.
 
 #### Document Viewers
@@ -339,6 +350,7 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 - [FluentAvalonia](https://github.com/amwx/FluentAvalonia) - Fluent Design and WinUi Controls.
 - [GMap.NET](https://github.com/judero01col/GMap.NET) - GMap.NET Allows the use of routing, geocoding, directions and maps from Google, Yahoo!, Bing, OpenStreetMap, ArcGIS, Pergo, SigPac, Yendux, Mapy.cz, Maps.lt, iKarte.lv, NearMap, HereMap, CloudMade, WikiMapia, MapQuest, and many more.
 - [HyperText](https://github.com/AvaloniaUtils/HyperText.Avalonia) - Control for visualizing and using hypertext.
+- [Iciclecreek.Avalonia.Terminal](https://github.com/tomlm/Iciclecreek.Avalonia.Terminal) - Full-featured, XTerm-compatible terminal emulator control and window for Avalonia apps.
 - [JamSoft.AvaloniaUI.Dialogs](https://github.com/jamsoft/JamSoft.AvaloniaUI.Dialogs) - An MVVM dialog service. Allows custom views, file dialogs, and includes a complete multistep Wizard Control.
 - [JamSoft.AvaloniaUI.Lcd](https://www.nuget.org/packages/JamSoft.AvaloniaUI.Lcd#readme-body-tab) - A highly configurable animated segmented LCD control.
 - [Jc.PopupView.Avalonia](https://github.com/jcsawyer/Jc.PopupView.Avalonia) - Beautiful, animated toasts, alerts, and other popups for Avalonia UI.
@@ -401,7 +413,9 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 
 ## Artificial Intelligence
 
+- [Avallama](https://github.com/4foureyes/avallama) - Friendly cross-platform desktop UI for Ollama local AI models with private chat history.
 - [Avalonia-Skills](https://github.com/linuxdevel/Avalonia-skills) - AI agent skills for OpenCode, Claude Code, and other agents — dense reference covering the full Avalonia framework (XAML, layout, styling, data binding, MVVM, controls, testing, deployment, and WPF migration). Install with a single `curl` command.
+- [ChatGPT](https://github.com/wieslawsoltes/ChatGPT) - Cross-platform ChatGPT client for Windows, macOS, Linux, iOS, Android, and WebAssembly.
 - [ComeOnOver Desktop Launcher](https://github.com/LewisIsWorking/ComeOnOverDesktopLauncher) - A Windows launcher that manages multiple isolated Claude AI instances side by side, with per-slot resource monitoring, thumbnails, and auto-update via Velopack.
 
 ## Tooling
