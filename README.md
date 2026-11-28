@@ -66,9 +66,13 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 - [Apollo Studio](https://github.com/mat1jaczyyy/apollo-studio) - Apollo Studio is a standalone editor and live playback engine for RGB Launchpad light effects.
 - [Bluestone](https://github.com/djflan/Bluestone) - Open-source, cross-platform digital audio workstation (DAW) built with Avalonia.
 - [DrumBuddy](https://github.com/sz-balage/DrumBuddy) - A cross-platform app for drummers, allowing them to record, manage, and learn new digital sheets, with real-time feedback.
+- [LocalAudiobookStudio](https://github.com/Berni-k/LocalAudiobookStudio) - Desktop app to turn text books into chapterized audiobooks with local AI voices.
+- [Ohrbob](https://github.com/ohrbob-org/ohrbob.app) - Cross-platform podcast and personalized radio station manager for desktop and mobile.
+- [OpenBroadcaster](https://github.com/WickedMediaSolutions/openbroadcaster) - Professional radio automation and live streaming deck system built on Avalonia.
 - [OpenPhonos](https://github.com/amp64/openphonos) - A cross-platform Sonos app built with Avalonia.
 - [OpenUTAU](https://github.com/stakira/OpenUtau) - A cross-platform singing synthesis platform.
 - [Powerliminals Player](https://github.com/mysteryx93/HanumanInstituteApps/wiki/Powerliminals-Player) - Plays multiple audios simultaneously at varying speeds.
+- [Symphex](https://github.com/CyberNilsen/Symphex) - Modern media and audio extractor with automated metadata and album art tagging.
 - [XmlyDownloader](https://github.com/zxyao145/XmlyDownloader) - Free audio downloader for ximalaya.com based on Avalonia.
 - [xquartz](https://gitlab.com/galahadd/xquartz) - Cross-platform, modern, minimalistic, intuitive, simple music player.
 - [Xune](https://github.com/VitalElement/Xune) - A cross-platform resurrection of Zune Desktop Music player using AvaloniaUI.
@@ -97,8 +101,10 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 - [Jaya](https://github.com/waliarubal/Jaya) - Cross-platform file explorer application for Windows, Linux, and macOS operating systems.
 - [Peerfluence](https://github.com/ligenq/Peerfluence) - Cross-platform BitTorrent client with Torznab integration and MCP support.
 - [Purple Explorer](https://github.com/telstrapurple/PurpleExplorer) - A cross-platform desktop application to manage messages in Azure service bus and queue.
+- [RatioForge](https://github.com/tsautier/RatioForge) - Cross-platform BitTorrent simulation tool built with .NET and Avalonia UI.
 
 ### Finance
+- [Angor](https://github.com/block-core/angor) - Decentralized peer-to-peer funding protocol built on Bitcoin and Nostr with Avalonia UI.
 - [Monetria](https://github.com/joaovitored/Monetria) -  A simple personal finance management
 - [Nethereum UI](https://github.com/Nethereum/Nethereum.UI.Desktop) - Simple wallet cross-platform using Avalonia UI.
 - [WalletWasabi](https://github.com/WalletWasabi/WalletWasabi) - Open-source, non-custodial, privacy focused Bitcoin wallet for Windows, Linux, and macOS. Built-in Tor, CoinJoin, and coin control features.
