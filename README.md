@@ -511,3 +511,10 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 - [VpnHood](https://github.com/vpnhood/VpnHood) - An open-source VPN, from the engine to the apps and the server, written in C# on .NET. It re... (⭐ 2545)
 - [weather](https://github.com/rocksdanister/weather) - Windows native weather app powered by DirectX12 animations. (⭐ 766)
 - [ZXSpeculator](https://github.com/deanthecoder/ZXSpeculator) - Cross-platform ZX Spectrum emulator written in C#. (⭐ 110)
+
+
+### Discovered Candidates (Auto-Review)
+
+
+- [Libzora](https://github.com/kingstacker/Libzora) - Cross-platform ebook manager and Kindle companion: local library, EPUB/PDF/AZW3 reader, bidi... (⭐ 99)
+- [RDPilot](https://github.com/ErnieBernie10/RDPilot) - Fast, open-source RDP client for Windows and Linux, built with Avalonia and FreeRDP. (⭐ 31)
